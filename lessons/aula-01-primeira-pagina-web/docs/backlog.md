@@ -2,24 +2,23 @@
 
 > Este é um exemplo inicial. A equipe deve adaptar as histórias ao problema escolhido e manter a ordem de prioridade.
 
-## P1 — Entender a proposta
+## P1 – Entender a proposta do app
 
-**Como** visitante, **quero** compreender a proposta **para** saber qual problema o projeto pretende resolver.
+*Como* participante, *quero* compreender a proposta do FutManager *para* saber como gerenciar as partidas do time.
 
-**Critério observável:** título e descrição aparecem sem erros na página.
+*Critério observável:* título e descrição do FutManager aparecem sem erros na página.
 
-## P2 — Registrar interesse
+## P2 – Confirmar presença no jogo
 
-**Como** visitante, **quero** marcar interesse **para** indicar que a proposta é relevante para mim.
+*Como* jogador, *quero* clicar no botão de presença *para* indicar que jogarei a próxima partida.
 
-**Critério observável:** o botão produz uma confirmação visível.
+*Critério observável:* o botão altera sua apresentação visual e responde ao clique.
 
-## P3 — Receber retorno da ação
+## P3 – Receber confirmação da ação
 
-**Como** visitante, **quero** visualizar uma mensagem **para** saber que meu clique foi reconhecido.
+*Como* jogador, *quero* visualizar a confirmação de presença *para* ter certeza de que minha vaga foi registrada.
 
-**Critério observável:** o texto de status muda após o clique.
-
+*Critério observável:* o texto de status atualiza para a mensagem de confirmação após o clique.
 ## Ideias para depois
 
 - [ ] ________________________________________________________________
