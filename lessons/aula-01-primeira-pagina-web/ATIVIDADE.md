@@ -80,7 +80,7 @@ git log -1 --oneline
 
 Responda em até quatro linhas:
 
-1. Quem iniciou a requisição e quem respondeu?
-2. Qual é a diferença entre o arquivo HTML e o DOM observado no navegador?
-3. Qual evidência prova que a equipe concluiu o primeiro incremento?
-4. Qual rota de execução a dupla utilizou: npm/npx ou Python?
+1. Quem iniciou a requisição e quem respondeu?O navegador (cliente) iniciou a requisição HTTP e o servidor local (⁠npx serve⁠) respondeu enviando os arquivos HTML, CSS e JS.
+2. Qual é a diferença entre o arquivo HTML e o DOM observado no navegador?O HTML é o arquivo estático no disco, enquanto o DOM é a árvore de elementos criada na memória do navegador que o JS altera em tempo real.
+3. Qual evidência prova que a equipe concluiu o primeiro incremento?O hash de confirmação ⁠2434777⁠ e a mensagem de commit exibidos ao executar o comando ⁠git log -1 --oneline⁠.
+4. Qual rota de execução a dupla utilizou: npm/npx ou Python?Rota npm/npx (⁠npx serve⁠).
