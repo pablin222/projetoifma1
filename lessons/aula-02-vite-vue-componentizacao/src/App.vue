@@ -7,12 +7,9 @@ import AppFooter from './components/AppFooter.vue'
 <template>
   <div class="page-shell">
     <AppHeader />
-
     <main>
       <ProjectCard />
     </main>
-
     <AppFooter />
   </div>
 </template>
-
