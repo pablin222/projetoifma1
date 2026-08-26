@@ -1,6 +1,6 @@
 <template>
   <header class="app-header">
-    <p class="eyebrow">IFMA · Projeto Integrador</p>
+    <p class="eyebrow">IFMA · Projeto de carro</p>
     <h1>Projeto Integrador Web</h1>
     <p>Primeiro protótipo organizado com Vue 3.</p>
   </header>

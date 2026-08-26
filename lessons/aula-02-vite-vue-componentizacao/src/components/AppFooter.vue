@@ -1,6 +1,6 @@
 <template>
   <footer class="app-footer">
-    <small>Laboratório de Vue 3 · IFMA · 2026</small>
+    <small>carro desenvolvido por pablo · IFMA · 2026</small>
   </footer>
 </template>
 
