@@ -1,9 +1,22 @@
+<<<<<<< HEAD
 # Logs
 logs
+=======
+<<<<<<< HEAD
+# Dependências
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Logs
+>>>>>>> 8dad1bbc9d034be3b9dd0f020b117ab069918adf
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+<<<<<<< HEAD
 lerna-debug.log*
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
@@ -66,10 +79,23 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variable files
+=======
+pnpm-debug.log*
+
+# Build / cache
+dist/
+build/
+web-build/
+.cache/
+.metro-health-check*
+
+# Ambiente
+>>>>>>> 8dad1bbc9d034be3b9dd0f020b117ab069918adf
 .env
 .env.*
 !.env.example
 
+<<<<<<< HEAD
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache
@@ -141,3 +167,43 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+=======
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Projeto-base temporário
+lessons/2/_expo-base/
+
+# ZIP temporário da atividade
+lessons/2/eda-project.zip
+=======
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+>>>>>>> da99a30ab7c87af4316c7cc80f94c8a0f6248d13
+>>>>>>> 8dad1bbc9d034be3b9dd0f020b117ab069918adf
